@@ -246,21 +246,22 @@ AI-powered invoice extraction application that processes PDF invoices and export
 <h2 align="center">🐍 Contribution Snake</h2>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MdNvD/MdNvD/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation"/>
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/MdNvD/MdNvD/output/github-contribution-grid-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/MdNvD/MdNvD/output/github-contribution-grid-snake.svg"
+    />
+    <img
+      alt="Mohamed Navith's GitHub contribution snake"
+      src="https://raw.githubusercontent.com/MdNvD/MdNvD/output/github-contribution-grid-snake.svg"
+      width="100%"
+    />
+  </picture>
 </p>
-
-<!--
-SNAKE SETUP:
-
-Create this file:
-.github/workflows/snake.yml
-
-Use the Platane/snk GitHub Action.
-Commit and push the workflow.
-Run it from the GitHub Actions tab.
--->
-
----
 
 <!-- ═══════════════════════ CURRENTLY LEARNING ═══════════════════════ -->
 
