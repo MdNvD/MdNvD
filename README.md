@@ -299,10 +299,6 @@ AI-powered invoice extraction application that processes PDF invoices and export
   </a>
 </p>
 
-<p align="center">
-  💬 Feel free to connect with me for collaborations, projects and development discussions.
-</p>
-
 <!--
 Add your verified social media links when available:
 
