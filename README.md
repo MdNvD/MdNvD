@@ -236,7 +236,13 @@ AI-powered invoice extraction application that processes PDF invoices and export
 <h2 align="center">📈 Contribution Activity</h2>
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=MdNvD&bg_color=0D1117&color=E6EDF3&line=3B82F6&point=06B6D4&area=true&hide_border=true" alt="GitHub contribution activity graph"/>
+  <a href="https://github.com/MdNvD">
+    <img
+      src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=MdNvD&bg_color=0D1117&color=E6EDF3&line=3B82F6&point=06B6D4&area=true&hide_border=true&custom_title=Mohamed%20Navith's%20GitHub%20Activity"
+      alt="Mohamed Navith GitHub Contribution Activity Graph"
+      width="95%"
+    />
+  </a>
 </p>
 
 ---
