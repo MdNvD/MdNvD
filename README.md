@@ -1,4 +1,3 @@
-```markdown
 <!-- ═══════════════════════ HEADER BANNER ═══════════════════════ -->
 
 <picture>
@@ -313,4 +312,3 @@ Email: mailto:YOUR_EMAIL
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,100:06B6D4&height=120&section=footer&animation=twinkling" width="100%" alt="Blue and cyan waving footer"/>
 </p>
-```
