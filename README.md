@@ -305,7 +305,7 @@ Email: mailto:YOUR_EMAIL
 -->
 
 <p align="center">
-  💌 Feel free to connect with me for collaboration, projects and development discussions.
+  💬 Feel free to connect with me for collaboration, projects and development discussions.
 </p>
 
 ---
