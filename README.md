@@ -2,11 +2,14 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,100:06B6D4&height=220&section=header&text=Mohamed%20Navith&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20Ideas%20Into%20Digital%20Solutions&descAlignY=60&descSize=17">
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,100:06B6D4&height=220&section=header&text=Mohamed%20Navith&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38">
+
   <source media="(prefers-color-scheme: light)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:60A5FA,100:3B82F6&height=220&section=header&text=Mohamed%20Navith&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20Ideas%20Into%20Digital%20Solutions&descAlignY=60&descSize=17">
-  <img width="100%" alt="Mohamed Navith GitHub profile banner"
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,100:06B6D4&height=220&section=header&text=Mohamed%20Navith&fontSize=55&fontColor=ffffff">
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:60A5FA,100:3B82F6&height=220&section=header&text=Mohamed%20Navith&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38">
+
+  <img width="100%"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,100:06B6D4&height=220&section=header&text=Mohamed%20Navith&fontSize=50&fontColor=ffffff"
+    alt="Mohamed Navith profile banner">
 </picture>
 
 <!-- ═══════════════════════ INTRODUCTION ═══════════════════════ -->
